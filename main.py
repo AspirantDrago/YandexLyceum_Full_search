@@ -37,6 +37,7 @@ response = requests.get(API_URL_STATIC, params={
     'apikey': API_KEY_STATIC,
     'll': '{},{}'.format(coords.longitude, coords.latitude),
     'spn': '{},{}'.format(coords.width, coords.height),
+    'pt': '{},{},pm2dbl'.format(coords.longitude, coords.latitude),
 })
 if not response:
     error_handle(response, 102)
